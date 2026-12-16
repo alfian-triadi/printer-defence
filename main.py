@@ -1,7 +1,8 @@
 """The Printer's Defence: one line, written to /output/entry.txt for the judge.
 
 The printer's own excuse for jamming: it was not a malfunction, it was
-the one break in the office that everyone respects.
+the one break in the office that everyone respects. Short, plain, and
+told from the printer's side of the paper tray.
 """
 
 import os
